@@ -18,8 +18,9 @@ Game ini tidak menggunakan engine atau middleware tertentu. <br />
 ### 2.4 File Format
 | File Type  | Extention | Description |
 | ------------- | ------------- | ----------- |
-| Assets  | .png, .jpg  | Image used in game |
+| Assets  | .png , .jpg  | Image used in game |
 | Code Script  | .cs  | Game Script   |
+| Audio | .mp3 , .wav | Audio used in game |
 
 ### 2.5 Technical Code
 **2.5.1 Technical specification**
