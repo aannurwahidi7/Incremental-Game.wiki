@@ -10,6 +10,7 @@
 |  Prog | Unity        | Ver 2018.3.3f1      |
 |  Prog | Android SDK  | Ver 30.0.3          |
 |  Prog | Firebase SDK | Ver unity sdk 8.3.0 |
+|  Prog | Java Oracle  | Ver 10.0.2" 2018-07-17 |
 
 ### 2.3 Engines & Middleware
 Game ini tidak menggunakan engine atau middleware tertentu. <br />
